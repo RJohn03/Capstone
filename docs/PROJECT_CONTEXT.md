@@ -7,11 +7,11 @@ Read the [Drive Master Project Context](https://docs.google.com/document/d/1sKSF
 ## Repository documentation and shared progress
 
 - **Updated and contributor** 2026-12-07 · Codex
-- **Status and branch** Ready for review · `codex/pid-repo-organization`
+- **Status and branch** Complete · `codex/pid-repo-organization` · integration into `main` approved
 - **Work completed** Audited the README-only baseline, linked the Drive Master Project Context, set up shared Codex and Claude instructions, and made this file the progress record for project sessions.
 - **Files and references** `README.md`, `AGENTS.md`, `CLAUDE.md`, `docs/PROJECT_CONTEXT.md`, and `docs/handoffs/README.md`. [Initial repository audit](handoffs/2026-12-07-repository-setup.md)
-- **Verification** The baseline has no project build or test entry point. The earlier setup verified ignore rules and the Claude import. This update checks the links and both agents’ route to this file.
-- **Blocker or next step** Review the branch and use this file to record the next implementation or investigation task. Confirm original checkouts and toolchains before importing implementation.
+- **Verification** The baseline has no project build or test entry point. The earlier setup verified ignore rules and the Claude import. Verified the links and both agents’ route to this file. The Drive Master Project Context and AI Instructions now document the Git write-back workflow.
+- **Blocker or next step** Use this file to record the next implementation or investigation task. Confirm original checkouts and toolchains before importing implementation.
 
 ## Entry template
 
