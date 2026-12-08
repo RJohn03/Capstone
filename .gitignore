@@ -1,0 +1,32 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.key
+*.p12
+*.pfx
+
+# Local dependency environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+
+# Dedicated local data directories and model downloads
+/cache/
+/artifacts/
+/models/weights/
+*.safetensors
+*.gguf
+*.log
+
+# Reserve this path for runtime output if the preview is imported here
+/experiments/exo-preview/home/
+
+# Add build outputs by project path after confirming the toolchain.
+# Keep lockfiles, test fixtures, design sources and required vendor files versioned.
