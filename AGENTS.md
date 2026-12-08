@@ -11,9 +11,10 @@ PID is Western University ECE 4415/4416 Group 20. Read the repository README and
 
 ## Session continuity
 
-- Check the current branch, working tree and recent commits before editing. Read the latest relevant [team handoffs](docs/handoffs/README.md). Check related open pull requests and remote branches when work may overlap. Use the handoff to identify outstanding work and verify it against the current files and project sources.
-- Preserve other people’s local work. If tasks overlap, identify the active branch and owner and coordinate before editing the same files.
-- For substantial tasks, update a short handoff on the task branch at a checkpoint or before ending a session. Include the branch or PR, relevant commits or paths, source links, what changed, actual verification results, blockers and the next step. Link the note from the PR when one exists. Only publish it through the authorized Git workflow.
+- Before starting or resuming work, read [docs/PROJECT_CONTEXT.md](docs/PROJECT_CONTEXT.md). Check your branch, working tree and recent commits. Review related open PRs and remote branch versions of that file for teammate updates that have yet to merge.
+- Whenever you do project work, write directly to your task entry in `docs/PROJECT_CONTEXT.md` at a meaningful checkpoint and before you pause, finish, or hand off. Record the contributor, date, status, branch or PR, work completed, files and evidence, actual verification results, blockers, and the next concrete step. Update the same entry when resuming a task. Preserve teammates’ entries.
+- Share the file update alongside the work through the authorized Git workflow. Point to your entry from the PR when one exists. Say when an update is still local or when a teammate’s context is inaccessible. [Sharing context across branches](docs/handoffs/README.md)
+- If tasks overlap, identify the active branch and owner and coordinate before editing the same files.
 
 ## Repository work
 

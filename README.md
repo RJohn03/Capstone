@@ -10,7 +10,7 @@ PID is Group 20 of Western University’s ECE 4415/4416 engineering capstone. Th
 | `AGENTS.md` | Shared repository instructions for AI coding agents |
 | `CLAUDE.md` | Loads the shared instructions into Claude Code |
 | `.gitignore` | Local credentials and generated artifacts to exclude from Git |
-| `docs/handoffs/` | Shared engineering context across teammates and AI sessions |
+| `docs/PROJECT_CONTEXT.md` | Shared progress, verification, blockers and next steps |
 
 Add subsystem directories when approved source or specifications are ready to enter the repository. Use native project layouts and record each component’s build and test commands alongside it.
 
@@ -24,7 +24,7 @@ cd Capstone
 git status --short --branch
 ```
 
-Start AI coding sessions in the repository root. Open the Master Project Context, check the active branch and related work, and read or update the relevant [team handoff](docs/handoffs/README.md). This workflow makes context available across separate shells and chats once the handoff is shared through Git.
+Start AI coding sessions in the repository root. Open the Drive Master Project Context and read the [shared project context](docs/PROJECT_CONTEXT.md) before work. Write your progress directly into that file at checkpoints and before you hand off, pause, or finish. Share the update through your task branch and point teammates to the entry in your PR. [Sharing context across branches](docs/handoffs/README.md)
 
 ## Build and test
 

@@ -1,29 +1,21 @@
-# Team handoffs
+# Sharing context across branches
 
-Use this directory to carry engineering context across people, shells and AI agents. Each active task gets its own short Markdown note in its working branch. Keep it current when you change direction, run an important check, encounter a blocker, or finish. Tasks with a pull request should link their note from the PR description so teammates can find it before the branch merges.
+Write project updates directly in [docs/PROJECT_CONTEXT.md](../PROJECT_CONTEXT.md). Update your task’s entry and preserve entries from other sessions. Keep detailed evidence in its existing location and link it from the shared file. [Initial repository audit](2026-12-07-repository-setup.md)
 
-## Starting or resuming work
+## Start or resume a task
 
-1. Read [AGENTS.md](../../AGENTS.md) and open the [Master Project Context](https://docs.google.com/document/d/1sKSFNdkv6ML3uYT4xvlNU8jPvf2alOhDe4VxeAmqlUY/edit). Use its linked sources to verify the requirement or decision affecting the task.
-2. Check `git status --short --branch` and recent commits. With GitHub access, check related open pull requests and branch activity when work may overlap. Use the GitHub view or `gh pr list`. Read a teammate’s branch note without switching branches using `git show origin/<branch>:docs/handoffs/<note>.md` after refreshing that remote branch if needed.
-3. Read the latest relevant handoff and compare it with the current code. Confirm the task owner and intended files before editing overlapping work. If an agent lacks a source or a teammate’s changes are local, record the gap and ask for the specific information needed to continue.
-4. Update the same task note when handing work back. Include the next concrete step and its evidence. Keep live session context private and share only the engineering facts the next person needs.
+1. Read [AGENTS.md](../../AGENTS.md), the [Drive Master Project Context](https://docs.google.com/document/d/1sKSFNdkv6ML3uYT4xvlNU8jPvf2alOhDe4VxeAmqlUY/edit), and your checkout’s project context file.
+2. Check `git status --short --branch` and recent commits. Check relevant open PRs and remote branches for updates the integration branch does not yet have. With remote access, fetch the relevant refs and read a teammate’s update without switching branches.
 
-## Handoff template
+   ```sh
+   git fetch origin
+   git show origin/<branch>:docs/PROJECT_CONTEXT.md
+   ```
 
-Use a unique filename such as `YYYY-MM-DD-<task>-<member>.md`. The status can be `active`, `blocked`, `ready for review`, or `complete`.
+3. Confirm the task owner and planned files if work overlaps. Flag updates or evidence you cannot access.
 
-```markdown
-# Task title
+## Share a checkpoint or handoff
 
-- Updated (date/time and zone) and owner
-- Status, branch or PR, and baseline or relevant commits
-- Goal, relevant files, and overlapping work
-- Drive source links and Git paths consulted
-- Work completed and current state
-- Verification commands, results and evidence links, or checks still pending
-- Assumptions, blockers and decisions awaiting group confirmation
-- Next concrete step and person needed, if known
-```
-
-Keep approved decisions and requirements in Drive. Link those sources from the note. Keep measurements and confirmations traceable to evidence. Leave credentials, local logs and full chat transcripts out of handoffs.
+1. Update your task entry before you pause, finish, or hand off. Include actual results, remaining checks, and the next concrete step.
+2. Include the edit in the task branch when committing and pushing are authorized. Reference the entry in the PR so teammates can find it before merge. If remote publishing is unavailable, record that the entry is local in your handoff to the user.
+3. When integrating parallel updates, preserve each task entry and reconcile duplicate entries using verified history. Keep requirements and approved engineering decisions in Drive. Keep secrets and private transcripts out of Git.
